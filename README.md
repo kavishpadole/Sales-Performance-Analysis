@@ -33,12 +33,12 @@ The Excel file `Dimension Table.xlsx` includes the following sheets:
 
 ---
 
-## 🚀 Key Insights  
-
-- **Regional Sales Trends** → Compare sales across U.S. states.  
-- **Shipping Efficiency** → Identify delays or bottlenecks in shipping.  
-- **Salesperson Performance** → Evaluate contribution of each salesperson.  
-- **Product Segmentation** → Understand revenue drivers by category.  
+## 🔍 Key Findings (2015 data)
+- **Bikes drive ~63% of revenue** ($612.9K of $967.2K); Components add ~32%. Clothing and Accessories together are under 5%.
+- **Bob led sales ($360K)**, followed by John ($349K) and Richard ($258K). Richard's gap comes mainly from Bikes ($154K vs. John's $244K).
+- **Sales collapsed in Q4:** Nov ($25.6K) and Dec ($20.5K) were far below the ~$80K monthly average. March was the peak at $144.8K.
+- **Low-priority orders ship slowest:** 83–114 days vs. 33–60 days for other priorities.
+- **Express Air was slower than Regular Air** in most priority groups (e.g. 60.7 vs 37.9 days for Critical), which points to a process or data-quality problem worth investigating.
 
 ---
 
